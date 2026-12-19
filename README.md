@@ -1,4 +1,9 @@
+<p align="center"><img src="docs/icono.png" width="128" alt="Titán Launcher"></p>
+
 # Titán Launcher
+
+![Inicio](docs/capturas/01-inicio.png)
+
 
 Launcher y gestor de motores (*runtimes*) para ejecutar el dump de **GTA VI (Xbox Series)** en
 Windows. Detecta los motores instalados, verifica su integridad, aplica perfiles por equipo y
@@ -7,6 +12,13 @@ lanza el juego con los ajustes de cada motor.
 - Descarga: pestaña **Releases** de este repositorio.
 - Requisitos: Windows 10/11 x64, tu propia copia del juego y uno de los motores compatibles.
 - Este repositorio **solo publica el programa compilado**; el código fuente no se distribuye.
+
+## Capturas
+
+| Motores | Perfil rápido |
+|---|---|
+| ![Motores](docs/capturas/02-motores.png) | ![Perfil rápido](docs/capturas/03-perfil-rapido.png) |
+| ![Ajustes](docs/capturas/04-ajustes.png) | |
 
 ## Qué hace
 

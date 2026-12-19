@@ -27,6 +27,11 @@ lanza el juego con los ajustes de cada motor.
 - Tu propia copia del juego (este programa **no** incluye ni distribuye archivos del juego).
 - Un motor compatible instalado (larp, vodka, darner o SHADDER) y una GPU con DirectX 12.
 
+## Licencias de terceros
+
+El ejecutable incluye CPython y Tcl/Tk. Sus licencias completas están en
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
 ## Aviso legal
 
 Titán Launcher es una herramienta independiente. No está afiliado, asociado, autorizado,
